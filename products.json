@@ -1,0 +1,282 @@
+[
+  {
+    "sku": "CLO-001",
+    "name": "Men's Cotton Kurta",
+    "category": "Clothing",
+    "price": 799,
+    "discount_percent": 10
+  },
+  {
+    "sku": "CLO-002",
+    "name": "Women's Anarkali Suit",
+    "category": "Clothing",
+    "price": 1499,
+    "discount_percent": 20
+  },
+  {
+    "sku": "CLO-003",
+    "name": "Men's Slim Fit Jeans",
+    "category": "Clothing",
+    "price": 1199,
+    "discount_percent": 15
+  },
+  {
+    "sku": "CLO-004",
+    "name": "Women's Cotton Saree",
+    "category": "Clothing",
+    "price": 1899,
+    "discount_percent": 25
+  },
+  {
+    "sku": "ELE-001",
+    "name": "boAt Airdopes 141",
+    "category": "Electronics",
+    "price": 1299,
+    "discount_percent": 30
+  },
+  {
+    "sku": "ELE-002",
+    "name": "Mi Power Bank 3i 20000mAh",
+    "category": "Electronics",
+    "price": 1699,
+    "discount_percent": 10
+  },
+  {
+    "sku": "ELE-003",
+    "name": "Noise ColorFit Pro 4 Smartwatch",
+    "category": "Electronics",
+    "price": 2499,
+    "discount_percent": 20
+  },
+  {
+    "sku": "ELE-004",
+    "name": "Samsung Galaxy M14 5G",
+    "category": "Electronics",
+    "price": 13999,
+    "discount_percent": 5
+  },
+  {
+    "sku": "FOO-001",
+    "name": "Bata Men's Formal Shoes",
+    "category": "Footwear",
+    "price": 1599,
+    "discount_percent": 10
+  },
+  {
+    "sku": "FOO-002",
+    "name": "Puma Running Shoes",
+    "category": "Footwear",
+    "price": 2999,
+    "discount_percent": 25
+  },
+  {
+    "sku": "FOO-003",
+    "name": "Women's Kolhapuri Chappal",
+    "category": "Footwear",
+    "price": 699,
+    "discount_percent": 15
+  },
+  {
+    "sku": "FOO-004",
+    "name": "Woodland Casual Boots",
+    "category": "Footwear",
+    "price": 3499,
+    "discount_percent": 10
+  },
+  {
+    "sku": "HOM-001",
+    "name": "Prestige Induction Cooktop",
+    "category": "Home & Kitchen",
+    "price": 1899,
+    "discount_percent": 15
+  },
+  {
+    "sku": "HOM-002",
+    "name": "Milton Thermosteel Flask",
+    "category": "Home & Kitchen",
+    "price": 899,
+    "discount_percent": 10
+  },
+  {
+    "sku": "HOM-003",
+    "name": "Cello Non-Stick Cookware Set",
+    "category": "Home & Kitchen",
+    "price": 2199,
+    "discount_percent": 20
+  },
+  {
+    "sku": "HOM-004",
+    "name": "Bombay Dyeing Bedsheet Set",
+    "category": "Home & Kitchen",
+    "price": 1299,
+    "discount_percent": 30
+  },
+  {
+    "sku": "BEA-001",
+    "name": "Mamaearth Vitamin C Face Wash",
+    "category": "Beauty & Personal Care",
+    "price": 249,
+    "discount_percent": 10
+  },
+  {
+    "sku": "BEA-002",
+    "name": "Lakme Eyeconic Kajal",
+    "category": "Beauty & Personal Care",
+    "price": 199,
+    "discount_percent": 5
+  },
+  {
+    "sku": "BEA-003",
+    "name": "Biotique Bio Almond Oil",
+    "category": "Beauty & Personal Care",
+    "price": 179,
+    "discount_percent": 0
+  },
+  {
+    "sku": "BEA-004",
+    "name": "WOW Skin Science Shampoo",
+    "category": "Beauty & Personal Care",
+    "price": 349,
+    "discount_percent": 15
+  },
+  {
+    "sku": "SPO-001",
+    "name": "Cosco Yoga Mat",
+    "category": "Sports & Fitness",
+    "price": 599,
+    "discount_percent": 10
+  },
+  {
+    "sku": "SPO-002",
+    "name": "Yonex Badminton Racquet",
+    "category": "Sports & Fitness",
+    "price": 1799,
+    "discount_percent": 15
+  },
+  {
+    "sku": "SPO-003",
+    "name": "Nivia Football",
+    "category": "Sports & Fitness",
+    "price": 799,
+    "discount_percent": 20
+  },
+  {
+    "sku": "SPO-004",
+    "name": "Boldfit Gym Gloves",
+    "category": "Sports & Fitness",
+    "price": 449,
+    "discount_percent": 10
+  },
+  {
+    "sku": "BOO-001",
+    "name": "The White Tiger - Aravind Adiga",
+    "category": "Books",
+    "price": 399,
+    "discount_percent": 20
+  },
+  {
+    "sku": "BOO-002",
+    "name": "Wings of Fire - APJ Abdul Kalam",
+    "category": "Books",
+    "price": 250,
+    "discount_percent": 10
+  },
+  {
+    "sku": "BOO-003",
+    "name": "Ikigai - Hector Garcia",
+    "category": "Books",
+    "price": 299,
+    "discount_percent": 15
+  },
+  {
+    "sku": "BOO-004",
+    "name": "Rich Dad Poor Dad - Robert Kiyosaki",
+    "category": "Books",
+    "price": 299,
+    "discount_percent": 25
+  },
+  {
+    "sku": "TOY-001",
+    "name": "Funskool Ludo King Board Game",
+    "category": "Toys & Games",
+    "price": 349,
+    "discount_percent": 10
+  },
+  {
+    "sku": "TOY-002",
+    "name": "Hot Wheels Die-Cast Car Set",
+    "category": "Toys & Games",
+    "price": 599,
+    "discount_percent": 15
+  },
+  {
+    "sku": "TOY-003",
+    "name": "Barbie Dreamhouse Doll",
+    "category": "Toys & Games",
+    "price": 4999,
+    "discount_percent": 20
+  },
+  {
+    "sku": "TOY-004",
+    "name": "Fisher-Price Baby Rattle Set",
+    "category": "Toys & Games",
+    "price": 449,
+    "discount_percent": 5
+  },
+  {
+    "sku": "GRO-001",
+    "name": "Tata Sampann Toor Dal 1kg",
+    "category": "Grocery",
+    "price": 179,
+    "discount_percent": 5
+  },
+  {
+    "sku": "GRO-002",
+    "name": "Fortune Sunflower Oil 1L",
+    "category": "Grocery",
+    "price": 149,
+    "discount_percent": 0
+  },
+  {
+    "sku": "GRO-003",
+    "name": "India Gate Basmati Rice 5kg",
+    "category": "Grocery",
+    "price": 649,
+    "discount_percent": 10
+  },
+  {
+    "sku": "GRO-004",
+    "name": "Amul Ghee 1L",
+    "category": "Grocery",
+    "price": 599,
+    "discount_percent": 5
+  },
+  {
+    "sku": "JEW-001",
+    "name": "Tanishq Gold Plated Earrings",
+    "category": "Jewellery",
+    "price": 1499,
+    "discount_percent": 10
+  },
+  {
+    "sku": "JEW-002",
+    "name": "Silver Oxidised Jhumka Set",
+    "category": "Jewellery",
+    "price": 899,
+    "discount_percent": 15
+  },
+  {
+    "sku": "JEW-003",
+    "name": "Kundan Bridal Necklace Set",
+    "category": "Jewellery",
+    "price": 3999,
+    "discount_percent": 20
+  },
+  {
+    "sku": "JEW-004",
+    "name": "Men's Stainless Steel Bracelet",
+    "category": "Jewellery",
+    "price": 799,
+    "discount_percent": 10
+  }
+]

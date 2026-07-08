@@ -1,0 +1,46 @@
+{
+  "top_skus_by_revenue": [
+    {
+      "sku": "ELE-004",
+      "name": "Samsung Galaxy M14 5G",
+      "revenue": 5532404.8
+    },
+    {
+      "sku": "TOY-003",
+      "name": "Barbie Dreamhouse Doll",
+      "revenue": 1471705.6
+    },
+    {
+      "sku": "JEW-003",
+      "name": "Kundan Bridal Necklace Set",
+      "revenue": 1362859.2
+    },
+    {
+      "sku": "FOO-004",
+      "name": "Woodland Casual Boots",
+      "revenue": 758933.1
+    },
+    {
+      "sku": "ELE-003",
+      "name": "Noise ColorFit Pro 4 Smartwatch",
+      "revenue": 715713.6
+    }
+  ],
+  "top_categories_by_revenue": [
+    {
+      "category": "Electronics",
+      "revenue": 7150171
+    },
+    {
+      "category": "Jewellery",
+      "revenue": 2457108.15
+    },
+    {
+      "category": "Clothing",
+      "revenue": 2014088
+    }
+  ],
+  "total_revenue": 18748716.05,
+  "total_orders": 4401,
+  "average_order_value": 4260.1
+}

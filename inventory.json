@@ -1,0 +1,282 @@
+[
+  {
+    "sku": "CLO-001",
+    "name": "Men's Cotton Kurta",
+    "category": "Clothing",
+    "quantity": 177,
+    "reorder_level": 25
+  },
+  {
+    "sku": "CLO-002",
+    "name": "Women's Anarkali Suit",
+    "category": "Clothing",
+    "quantity": 167,
+    "reorder_level": 25
+  },
+  {
+    "sku": "CLO-003",
+    "name": "Men's Slim Fit Jeans",
+    "category": "Clothing",
+    "quantity": 24,
+    "reorder_level": 25
+  },
+  {
+    "sku": "CLO-004",
+    "name": "Women's Cotton Saree",
+    "category": "Clothing",
+    "quantity": 0,
+    "reorder_level": 25
+  },
+  {
+    "sku": "ELE-001",
+    "name": "boAt Airdopes 141",
+    "category": "Electronics",
+    "quantity": 11,
+    "reorder_level": 15
+  },
+  {
+    "sku": "ELE-002",
+    "name": "Mi Power Bank 3i 20000mAh",
+    "category": "Electronics",
+    "quantity": 119,
+    "reorder_level": 15
+  },
+  {
+    "sku": "ELE-003",
+    "name": "Noise ColorFit Pro 4 Smartwatch",
+    "category": "Electronics",
+    "quantity": 11,
+    "reorder_level": 15
+  },
+  {
+    "sku": "ELE-004",
+    "name": "Samsung Galaxy M14 5G",
+    "category": "Electronics",
+    "quantity": 0,
+    "reorder_level": 15
+  },
+  {
+    "sku": "FOO-001",
+    "name": "Bata Men's Formal Shoes",
+    "category": "Footwear",
+    "quantity": 129,
+    "reorder_level": 20
+  },
+  {
+    "sku": "FOO-002",
+    "name": "Puma Running Shoes",
+    "category": "Footwear",
+    "quantity": 48,
+    "reorder_level": 20
+  },
+  {
+    "sku": "FOO-003",
+    "name": "Women's Kolhapuri Chappal",
+    "category": "Footwear",
+    "quantity": 145,
+    "reorder_level": 20
+  },
+  {
+    "sku": "FOO-004",
+    "name": "Woodland Casual Boots",
+    "category": "Footwear",
+    "quantity": 0,
+    "reorder_level": 20
+  },
+  {
+    "sku": "HOM-001",
+    "name": "Prestige Induction Cooktop",
+    "category": "Home & Kitchen",
+    "quantity": 157,
+    "reorder_level": 20
+  },
+  {
+    "sku": "HOM-002",
+    "name": "Milton Thermosteel Flask",
+    "category": "Home & Kitchen",
+    "quantity": 146,
+    "reorder_level": 20
+  },
+  {
+    "sku": "HOM-003",
+    "name": "Cello Non-Stick Cookware Set",
+    "category": "Home & Kitchen",
+    "quantity": 0,
+    "reorder_level": 20
+  },
+  {
+    "sku": "HOM-004",
+    "name": "Bombay Dyeing Bedsheet Set",
+    "category": "Home & Kitchen",
+    "quantity": 88,
+    "reorder_level": 20
+  },
+  {
+    "sku": "BEA-001",
+    "name": "Mamaearth Vitamin C Face Wash",
+    "category": "Beauty & Personal Care",
+    "quantity": 161,
+    "reorder_level": 30
+  },
+  {
+    "sku": "BEA-002",
+    "name": "Lakme Eyeconic Kajal",
+    "category": "Beauty & Personal Care",
+    "quantity": 28,
+    "reorder_level": 30
+  },
+  {
+    "sku": "BEA-003",
+    "name": "Biotique Bio Almond Oil",
+    "category": "Beauty & Personal Care",
+    "quantity": 198,
+    "reorder_level": 30
+  },
+  {
+    "sku": "BEA-004",
+    "name": "WOW Skin Science Shampoo",
+    "category": "Beauty & Personal Care",
+    "quantity": 184,
+    "reorder_level": 30
+  },
+  {
+    "sku": "SPO-001",
+    "name": "Cosco Yoga Mat",
+    "category": "Sports & Fitness",
+    "quantity": 67,
+    "reorder_level": 20
+  },
+  {
+    "sku": "SPO-002",
+    "name": "Yonex Badminton Racquet",
+    "category": "Sports & Fitness",
+    "quantity": 60,
+    "reorder_level": 20
+  },
+  {
+    "sku": "SPO-003",
+    "name": "Nivia Football",
+    "category": "Sports & Fitness",
+    "quantity": 13,
+    "reorder_level": 20
+  },
+  {
+    "sku": "SPO-004",
+    "name": "Boldfit Gym Gloves",
+    "category": "Sports & Fitness",
+    "quantity": 164,
+    "reorder_level": 20
+  },
+  {
+    "sku": "BOO-001",
+    "name": "The White Tiger - Aravind Adiga",
+    "category": "Books",
+    "quantity": 69,
+    "reorder_level": 25
+  },
+  {
+    "sku": "BOO-002",
+    "name": "Wings of Fire - APJ Abdul Kalam",
+    "category": "Books",
+    "quantity": 11,
+    "reorder_level": 25
+  },
+  {
+    "sku": "BOO-003",
+    "name": "Ikigai - Hector Garcia",
+    "category": "Books",
+    "quantity": 91,
+    "reorder_level": 25
+  },
+  {
+    "sku": "BOO-004",
+    "name": "Rich Dad Poor Dad - Robert Kiyosaki",
+    "category": "Books",
+    "quantity": 119,
+    "reorder_level": 25
+  },
+  {
+    "sku": "TOY-001",
+    "name": "Funskool Ludo King Board Game",
+    "category": "Toys & Games",
+    "quantity": 135,
+    "reorder_level": 15
+  },
+  {
+    "sku": "TOY-002",
+    "name": "Hot Wheels Die-Cast Car Set",
+    "category": "Toys & Games",
+    "quantity": 41,
+    "reorder_level": 15
+  },
+  {
+    "sku": "TOY-003",
+    "name": "Barbie Dreamhouse Doll",
+    "category": "Toys & Games",
+    "quantity": 0,
+    "reorder_level": 15
+  },
+  {
+    "sku": "TOY-004",
+    "name": "Fisher-Price Baby Rattle Set",
+    "category": "Toys & Games",
+    "quantity": 116,
+    "reorder_level": 15
+  },
+  {
+    "sku": "GRO-001",
+    "name": "Tata Sampann Toor Dal 1kg",
+    "category": "Grocery",
+    "quantity": 173,
+    "reorder_level": 40
+  },
+  {
+    "sku": "GRO-002",
+    "name": "Fortune Sunflower Oil 1L",
+    "category": "Grocery",
+    "quantity": 17,
+    "reorder_level": 40
+  },
+  {
+    "sku": "GRO-003",
+    "name": "India Gate Basmati Rice 5kg",
+    "category": "Grocery",
+    "quantity": 170,
+    "reorder_level": 40
+  },
+  {
+    "sku": "GRO-004",
+    "name": "Amul Ghee 1L",
+    "category": "Grocery",
+    "quantity": 78,
+    "reorder_level": 40
+  },
+  {
+    "sku": "JEW-001",
+    "name": "Tanishq Gold Plated Earrings",
+    "category": "Jewellery",
+    "quantity": 165,
+    "reorder_level": 10
+  },
+  {
+    "sku": "JEW-002",
+    "name": "Silver Oxidised Jhumka Set",
+    "category": "Jewellery",
+    "quantity": 5,
+    "reorder_level": 10
+  },
+  {
+    "sku": "JEW-003",
+    "name": "Kundan Bridal Necklace Set",
+    "category": "Jewellery",
+    "quantity": 0,
+    "reorder_level": 10
+  },
+  {
+    "sku": "JEW-004",
+    "name": "Men's Stainless Steel Bracelet",
+    "category": "Jewellery",
+    "quantity": 56,
+    "reorder_level": 10
+  }
+]
